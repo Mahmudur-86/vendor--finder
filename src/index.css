@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-saffron-50:  #fff8ed;
+  --color-saffron-100: #ffefd4;
+  --color-saffron-200: #ffdaa3;
+  --color-saffron-400: #fb923c;
+  --color-saffron-500: #f97316;
+  --color-saffron-600: #ea580c;
+}
+
+/* Hide Leaflet attribution control */
+.leaflet-control-attribution {
+  display: none !important;
+}
